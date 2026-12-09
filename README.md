@@ -8,6 +8,8 @@ y reverb. Las teclas del teclado de la computadora son **totalmente
 configurables** desde la propia interfaz y se guardan en un archivo de
 configuración.
 
+![img1](/src/img1.png)
+
 ## Características
 
 - Síntesis polifónica (hasta 24 voces) de timbre de cuerda frotada.
@@ -22,6 +24,8 @@ configuración.
 - Detección de teclas duplicadas.
 - Volumen ajustable y persistente.
 - Configuración guardada en `~/.config/violin-virtual/violin.conf`.
+
+  ![img1](/src/img2.png)
 
 ## Dependencias
 
