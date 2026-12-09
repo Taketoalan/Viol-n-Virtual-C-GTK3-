@@ -1,5 +1,5 @@
 # Violín Virtual (C + GTK3)
-![img1](/src/img3.png)
+![img1](/src/img3.png) 
 
 Instrumento virtual escrito en C con interfaz GTK3: un violín dibujado con
 Cairo y un teclado de dos octavas (C4–C6). Cada nota se sintetiza en tiempo
